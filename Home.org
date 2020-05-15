@@ -1,7 +1,7 @@
 Welcome to the cg wiki!
 
 Need to expand on the following in the wiki. 
-1. Origin and Motivation
+1. [[https://github.com/kcramakrishna/cg/wiki/Origin-and-Motivation][Origin and Motivation]]
 1. Research and links
 1. Core logic
 1. Usage 
