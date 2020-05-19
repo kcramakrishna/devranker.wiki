@@ -15,7 +15,7 @@ Here are some links which talk about measuring developer productivity:
 * https://lqchen.github.io/COMPSAC18_commits.pdf
 
 
-Metrics being measured
+Metrics being used
 -----------------------
 Based on these and also our own experience of a couple of decades in software engineering, the following 'features' are being measured for the assessment.
 Initial iteration:
