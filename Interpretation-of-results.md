@@ -9,3 +9,5 @@ Since this tool predicts/classifies Developer commits over specified a time peri
 1. Short time periods (weekly/monthly) will be more accurate in quantum of contributions  
 1. Larger time periods (qrtrly/annual) will be more accurate in predicting skill levels. 
 1. Much longer time periods of multiple years can be used to assess quantum of developer contribution as well as developer skill evolution. This should not be used to asses developer skill level as developers become both more skilled and more productive over time. 
+
+More to be added when a Beta release is made
