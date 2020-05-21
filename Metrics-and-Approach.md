@@ -13,9 +13,11 @@ To begin with we hope to achieve a few outputs:
 1. Assess individual developer contribution since start of the project
 1. Individual developer contributions on a weekly and monthly basis
 1. Individual developer contributions over a specified time period
-1. Classify a developer into skill categories: Beginner, Novice, Intermediate, Advanced and Expert
-1. Classify a developer into categories based on quantum of contribution: ...TBD
-
+1. Classify a developer into skill categories: Beginner, Novice, Intermediate, Advanced and Expert - Note: This classification of the same developer can change based on time period considered.
+1. Classify a developer into categories based on quantum of contribution - Desultory? Contributor, Engaged, Champion. Note: This classification of the same developer can change based on time period considered.
+  
+Metrics
+--------
 Here are the list of developer commit metrics that we think make sense and we should be measuring either directly or via proxies. 
 1. (Per commit) LOC, number of files modified
 1. Code complexity of the above code
