@@ -29,3 +29,5 @@ Here are the list of developer commit metrics that we think make sense and we sh
 1. Frequency of Pull request rejections - This can be a good metric to see the progress in maturity of a developer. We would expect a novice developer to have a lot of rejections and over time, rejections become lesser until he gets push/commit access. 
 1. We debated whether "No of issues/tickets closed" should be one of the metrics for the model. It does not seem to be important since we have LOC/no. of files etc. We are ignoring this feature for now.
 1. Consistency - We debated if consistency of contributions should be a feature for our model. Consistency as defined by regularity and size of commits. Since we are assessing 'contributions' to a project, this does not seem important since we are considering all historical contributions. On the other hand, consistency is what keeps projects healthy and hence consistent developers are important. We decided to ignore this for now but we should debate this further for future versions. 
+
+## [Solution Approach](https://github.com/kcramakrishna/cg/wiki/Solution-Approach)
