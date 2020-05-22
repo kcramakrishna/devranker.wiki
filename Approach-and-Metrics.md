@@ -22,7 +22,7 @@ Here are the list of developer commit metrics that we think make sense and we sh
 1. (Per commit) LOC, number of files modified
 1. Code complexity of the above code
 1. Comments - Size and quality - Inline comments as well as commit notes
-1. Bugs found per developer per 1000 lines of code over the history of the project. 
+1. Bugs found per developer per 1000 lines of code over the history of the project (or the period under consideration). 
 1. Code churn per developer - aka Stability of code, This is also a proxy for Technical debt
 1. Developer Team work - i.e how is a team member helping other people to become more productive? We need to be able to use a proxy like 'participation in mailing list or forums' or 'comments in PR rejections' etc. We currently do not have clarity on how to define this and hence will ignore this for now.  
 1. Automated unit testing, - We would like to measure this i.e number of self-test in the code but we are not sure how to do this. We also expect bad code to be rejected at Code review stage. We will ignore this feature for now.
