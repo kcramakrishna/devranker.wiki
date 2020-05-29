@@ -31,3 +31,5 @@ Here are the list of developer commit metrics that we think make sense and we sh
 1. Consistency - We debated if consistency of contributions should be a feature for our model. Consistency as defined by regularity and size of commits. Since we are assessing 'contributions' to a project, this does not seem important since we are considering all historical contributions. On the other hand, consistency is what keeps projects healthy and hence consistent developers are important. We decided to ignore this for now but we should debate this further for future versions. 
 
 ## [Solution Approach](https://github.com/kcramakrishna/cg/wiki/Solution-Approach)
+
+## [Impact of churn](https://github.com/kcramakrishna/cg/wiki/How-do-we-look-at-churn%3F)
