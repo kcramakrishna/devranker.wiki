@@ -1,3 +1,13 @@
+Desired output
+--------------
+This needs further discussion but here are the initial thoughts.
+We want to be able to achieve at least 2 well defined outputs:
+1. Assign a 'numeric score' to the contributions of a developer for an arbitrarily defined time period.
+2. Classify a developer into a group based on the developer contributions. 
+Groups are of 2 types:
+a. Based on skill (quality of commits?): Newbie, Novice, Proficient, Expert
+b. Based on quantity (and regularity?) of contributions: Rare, Occasional, Regular, Prolific, Pillar  
+   
 Reliability of the predictions/classifications 
 ----------------------------------------------
 Most predictions and classification outputted by the tool will be based on pretrained models. We will be training the models from know projects (hopefully all public on github) and these models will be updated periodically as and when we add more projects for training.
