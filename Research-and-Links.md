@@ -44,3 +44,10 @@ We found that 'grimoirelab' project had mature engineering and 'pydriller' was p
 We tried both and decided to work with 'pydriller' to begin with and build our solution and then explore if we can 'import' this solution to girmoirelab.
 If you are testing out grimoirelab, we recommend using the docker approach (or a separate environment in python). https://github.com/chaoss/grimoirelab/blob/master/docker/README.md
 Here is the pip version for your virtual environment: https://pypi.org/project/grimoirelab/
+
+Notes on DMM
+--------------
+1. https://pydriller.readthedocs.io/en/latest/deltamaintainability.html#id1
+1. https://pure.tudelft.nl/portal/en/publications/the-delta-maintainability-model-measuring-maintainability-of-finegrained-code-changes(6ff67dee-2781-47d7-916f-bd36c5b61beb).html
+1. https://pure.tudelft.nl/portal/files/53625004/deltamaintainability.pdf
+
