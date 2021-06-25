@@ -6,6 +6,6 @@ Need to expand on the following in the wiki.
 1. [[https://github.com/kcramakrishna/cg/wiki/Approach-and-Metrics][Approach and Metrics]]
 1. [[https://github.com/kcramakrishna/cg/wiki/Usage][Usage]]
 1. [[https://github.com/kcramakrishna/cg/wiki/Interpretation-of-results][Interpretation of results]]
-1. [[https://github.com/kcramakrishna/cg/wiki/Roadmap-for-2020][Roadmap 2020]]
+1. [[https://github.com/kcramakrishna/cg/wiki/Roadmap-for-2020][Roadmap]]
 
 Discussions: [[https://groups.google.com/forum/#!forum/devscore][Devscore Google Groups]]
